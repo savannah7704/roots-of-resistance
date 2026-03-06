@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://dnui41lh2tjhx"]
+
+[ext_resource type="PackedScene" uid="uid://7vr1vui1i62s" path="res://neighborhood_street.glb" id="1_a202f"]
+[ext_resource type="PackedScene" uid="uid://uk1i72t2klw7" path="res://peashooter.tscn" id="2_noarx"]
+
+[node name="Node3D" type="Node3D"]
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.9848078, 0.1736482, 0, -0.1736482, 0.9848078, -9.114999, 6.5, 298.46698)
+
+[node name="Sketchfab_Scene" parent="." instance=ExtResource("1_a202f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9773722, 0, -4.121172)
+
+[node name="Sketchfab_Scene3" parent="." instance=ExtResource("2_noarx")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -9.115, 3, 287.115)
